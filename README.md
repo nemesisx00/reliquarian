@@ -50,8 +50,7 @@ Reliquarian is also built for Linux first. It should be compatible with any plat
 In order to compile Reliquarian, you will need the following tools installed:
 
 - [Rust](https://rust-lang.org/learn/get-started)
-
-Check [Freya](https://freyaui.dev) for any potential additional requirements.
+- [Freya](https://docs.rs/freya/latest/freya/_docs/development_setup/index.html)
 
 Now you're ready to fork and clone the repository.
 
@@ -74,7 +73,7 @@ cargo run --release
 ```
 
 > [!IMPORTANT]
-> At the moment, there is an issue with [Freya](https://freyaui.dev) where running the debug build will result in excessive lag in the UI. It still functions but, for the time being, it is recommended to only run the release build of Reliquarian.
+> At the moment, there is an issue with [Freya](https://freyaui.dev) where running the debug build will result in excessive lag in the UI. The debug build still functions but, for the time being, it is recommended to only run the release build.
 
 
 If you want to generate the executable for the release build, use the following command:
